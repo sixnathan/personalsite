@@ -11,7 +11,7 @@ open Verso Genre Blog Site Syntax
 def natkarri : Site := site Site.Home / 
 "home" Site.Home
 "interests" Site.Interest / 
-"theoremproving" Site.interests.theoremproving
+    "theoremproving" Site.interests.theoremproving
 "about" Site.About 
 "contact" Site.Contact 
 

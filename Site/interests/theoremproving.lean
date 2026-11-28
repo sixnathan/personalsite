@@ -1,7 +1,7 @@
 import VersoBlog 
 open Verso Genre Blog 
 
-#doc (Post) "theorem proving in lean 4" => 
+#doc (Page) "theorem proving in lean 4" => 
 
 %%% 
 authors := ["by nat"]
