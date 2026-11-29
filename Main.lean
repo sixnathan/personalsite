@@ -13,7 +13,6 @@ def natkarri : Site := site Site.Home /
 "interests" Site.Interests / 
     "theoremproving" Site.interests.theoremproving
 "about" Site.About 
-"contact" Site.Contact 
 
 
 def main := blogMain .default natkarri 

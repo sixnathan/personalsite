@@ -12,6 +12,12 @@ open Verso Genre Blog
 
   i was born in colchester, england. 
   
+  email me at dev \[at\] sixnathan \[dot\] com 
+
+  [twitter](https://x.com/natkarri)
+  [substack](https://substack.com/@sixnat)
+  [curius](https://curius.app/nathan-karri)
+
   this site was written in lean using [verso](https://verso.lean-lang.org/)
 
 
