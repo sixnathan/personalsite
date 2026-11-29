@@ -13,8 +13,7 @@ open Verso Genre Blog
   i was born in colchester, england. 
   
 
-
-  email me at `dev \[at\] sixnathan \[dot\] com` 
+  email me at `dev [at] sixnathan [dot] com` 
 
   [twitter](https://x.com/natkarri)
   [substack](https://substack.com/@sixnat)
