@@ -18,8 +18,8 @@ open Verso Genre Blog
   [twitter](https://x.com/natkarri)
   [substack](https://substack.com/@sixnat)
   [curius](https://curius.app/nathan-karri)
-
-
+  
+  [leave me a comment!](https://admonymous.co/nat)
 
   _this site was written in lean using [verso](https://verso.lean-lang.org/)_
 
